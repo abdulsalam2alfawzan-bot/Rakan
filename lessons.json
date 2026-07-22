@@ -1,0 +1,2349 @@
+[
+  {
+    "id": "lesson-1",
+    "number": 1,
+    "titleAr": "تكوين الجملة الإنجليزية",
+    "titleEn": "English Sentence Structure",
+    "summary": "ابدأ دائمًا بتحديد الفاعل والفعل ثم المفعول به. ترتيب الكلمات في الإنجليزية أكثر ثباتًا من العربية.",
+    "formula": "Subject + Verb + Object / Complement",
+    "table": [
+      [
+        "Subject",
+        "من يقوم بالفعل",
+        "Sara"
+      ],
+      [
+        "Verb",
+        "الفعل أو الحالة",
+        "reads"
+      ],
+      [
+        "Object",
+        "من أو ما وقع عليه الفعل",
+        "a book"
+      ],
+      [
+        "Adjective",
+        "غالبًا قبل الاسم أو بعد to be",
+        "a useful book / The book is useful"
+      ],
+      [
+        "Adverb",
+        "يصف الفعل وغالبًا يأتي بعده أو في موضع محدد",
+        "She speaks clearly"
+      ]
+    ],
+    "examples": [
+      [
+        "Ali drives a car.",
+        "يقود علي سيارة."
+      ],
+      [
+        "The small car moves slowly.",
+        "تتحرك السيارة الصغيرة ببطء."
+      ],
+      [
+        "My sister is very kind.",
+        "أختي لطيفة جدًا."
+      ]
+    ],
+    "clues": [
+      "حدّد أولًا من الفاعل.",
+      "ابحث عن الفعل الرئيسي.",
+      "لاحظ ما قبل الفراغ وما بعده لتعرف نوع الكلمة."
+    ],
+    "mistakes": [
+      "ترجمة ترتيب الجملة العربية حرفيًا.",
+      "وضع الصفة بعد الاسم دائمًا.",
+      "نسيان الفعل في الجملة الإنجليزية."
+    ],
+    "compare": "في العربية يمكن تغيير الترتيب بدرجة أكبر، أما الإنجليزية فتعتمد غالبًا على Subject + Verb + Object.",
+    "practice": [
+      [
+        "Choose the correct sentence.",
+        [
+          "She English studies.",
+          "She studies English.",
+          "Studies she English."
+        ],
+        "She studies English."
+      ],
+      [
+        "The word needed is a ___.: He is very ___.",
+        [
+          "noun",
+          "adjective",
+          "verb"
+        ],
+        "adjective"
+      ],
+      [
+        "Choose the correct order.",
+        [
+          "Always I drink coffee.",
+          "I always drink coffee.",
+          "I drink always coffee."
+        ],
+        "I always drink coffee."
+      ],
+      [
+        "In “The boy opened the door,” the object is ___.",
+        [
+          "the boy",
+          "opened",
+          "the door"
+        ],
+        "the door"
+      ]
+    ],
+    "topicKeys": [
+      "vocabulary_context",
+      "collocations"
+    ],
+    "relatedOriginalIds": [
+      25,
+      55,
+      89,
+      103,
+      105,
+      106,
+      107
+    ],
+    "relatedPracticeIds": [
+      68
+    ]
+  },
+  {
+    "id": "lesson-2",
+    "number": 2,
+    "titleAr": "فعل To Be",
+    "titleEn": "Verb To Be",
+    "summary": "يعمل to be فعلًا رئيسيًا لوصف الهوية والحالة والمكان، ويعمل فعلًا مساعدًا في الأزمنة المستمرة والمبني للمجهول.",
+    "formula": "I am | He/She/It is | You/We/They are | I/He/She/It was | You/We/They were",
+    "table": [
+      [
+        "I",
+        "am / was",
+        "I am ready."
+      ],
+      [
+        "He/She/It",
+        "is / was",
+        "She is tired."
+      ],
+      [
+        "You/We/They",
+        "are / were",
+        "They were late."
+      ],
+      [
+        "Negative",
+        "be + not",
+        "He isn't here."
+      ],
+      [
+        "Question",
+        "Be + subject...?",
+        "Are you ready?"
+      ]
+    ],
+    "examples": [
+      [
+        "I am a student.",
+        "أنا طالب."
+      ],
+      [
+        "They aren't at home.",
+        "هم ليسوا في المنزل."
+      ],
+      [
+        "Was she busy?",
+        "هل كانت مشغولة؟"
+      ]
+    ],
+    "clues": [
+      "بعد الفراغ اسم أو صفة أو مكان دون فعل آخر.",
+      "طابق الفعل مع المفرد والجمع.",
+      "في السؤال قد يأتي am/is/are/was/were قبل الفاعل."
+    ],
+    "mistakes": [
+      "I is.",
+      "They is.",
+      "Do you are ready?"
+    ],
+    "compare": "مع الأفعال العادية نستخدم do/does في السؤال، أما مع to be فنقدمه مباشرة: Is he...? لا Does he be...?",
+    "practice": [
+      [
+        "We ___ happy.",
+        [
+          "am",
+          "is",
+          "are"
+        ],
+        "are"
+      ],
+      [
+        "___ he at work yesterday?",
+        [
+          "Was",
+          "Did",
+          "Is"
+        ],
+        "Was"
+      ],
+      [
+        "I ___ not tired.",
+        [
+          "am",
+          "do",
+          "are"
+        ],
+        "am"
+      ],
+      [
+        "They ___ in Jeddah last week.",
+        [
+          "were",
+          "was",
+          "are"
+        ],
+        "were"
+      ]
+    ],
+    "topicKeys": [
+      "to_be"
+    ],
+    "relatedOriginalIds": [
+      6,
+      26
+    ],
+    "relatedPracticeIds": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "lesson-3",
+    "number": 3,
+    "titleAr": "الضمائر والملكية",
+    "titleEn": "Pronouns & Possessives",
+    "summary": "اختر الضمير حسب وظيفته: فاعل أو مفعول أو ملكية أو انعكاس.",
+    "formula": "Subject: I/he/she... | Object: me/him/her... | Possessive adjective: my/his/her... | Possessive pronoun: mine/his/hers...",
+    "table": [
+      [
+        "I",
+        "me",
+        "my",
+        "mine",
+        "myself"
+      ],
+      [
+        "you",
+        "you",
+        "your",
+        "yours",
+        "yourself/yourselves"
+      ],
+      [
+        "he",
+        "him",
+        "his",
+        "his",
+        "himself"
+      ],
+      [
+        "she",
+        "her",
+        "her",
+        "hers",
+        "herself"
+      ],
+      [
+        "we",
+        "us",
+        "our",
+        "ours",
+        "ourselves"
+      ],
+      [
+        "they",
+        "them",
+        "their",
+        "theirs",
+        "themselves"
+      ]
+    ],
+    "examples": [
+      [
+        "She called me.",
+        "اتصلت بي."
+      ],
+      [
+        "This is our room.",
+        "هذه غرفتنا."
+      ],
+      [
+        "The blue bag is theirs.",
+        "الحقيبة الزرقاء لهم."
+      ],
+      [
+        "We enjoyed ourselves.",
+        "استمتعنا."
+      ]
+    ],
+    "clues": [
+      "قبل الفعل غالبًا ضمير فاعل.",
+      "بعد الفعل أو حرف الجر ضمير مفعول.",
+      "قبل الاسم صفة ملكية؛ دون اسم ضمير ملكية."
+    ],
+    "mistakes": [
+      "This book is my.",
+      "He called I.",
+      "We enjoyed us."
+    ],
+    "compare": "my يحتاج اسمًا بعده، أما mine فيأتي وحده: my book / the book is mine.",
+    "practice": [
+      [
+        "Sara helped ___.",
+        [
+          "I",
+          "me",
+          "my"
+        ],
+        "me"
+      ],
+      [
+        "This is ___ car.",
+        [
+          "their",
+          "theirs",
+          "them"
+        ],
+        "their"
+      ],
+      [
+        "The red pen is ___.",
+        [
+          "her",
+          "hers",
+          "she"
+        ],
+        "hers"
+      ],
+      [
+        "They prepared the food ___.",
+        [
+          "themselves",
+          "their",
+          "them"
+        ],
+        "themselves"
+      ]
+    ],
+    "topicKeys": [
+      "pronouns",
+      "possessives",
+      "indefinite_pronouns",
+      "determiners"
+    ],
+    "relatedOriginalIds": [
+      7,
+      11,
+      14,
+      23,
+      27,
+      33,
+      40,
+      62,
+      82,
+      88,
+      114
+    ],
+    "relatedPracticeIds": [
+      3,
+      4,
+      70
+    ]
+  },
+  {
+    "id": "lesson-4",
+    "number": 4,
+    "titleAr": "المضارع البسيط",
+    "titleEn": "Present Simple",
+    "summary": "يستخدم للعادات والحقائق والأحداث المتكررة. ركّز على الفاعل وكلمات التكرار.",
+    "formula": "I/You/We/They + base verb | He/She/It + verb-s/es | do/does في السؤال والنفي",
+    "table": [
+      [
+        "Affirmative",
+        "She works.",
+        "هي تعمل."
+      ],
+      [
+        "Negative",
+        "She doesn't work.",
+        "هي لا تعمل."
+      ],
+      [
+        "Question",
+        "Does she work?",
+        "هل تعمل؟"
+      ],
+      [
+        "Frequency",
+        "always, usually, often, sometimes, never",
+        "كلمات دالة"
+      ]
+    ],
+    "examples": [
+      [
+        "I drink coffee every morning.",
+        "أشرب القهوة كل صباح."
+      ],
+      [
+        "He goes to work by bus.",
+        "يذهب إلى العمل بالحافلة."
+      ],
+      [
+        "They don't live here.",
+        "هم لا يعيشون هنا."
+      ]
+    ],
+    "clues": [
+      "every day/week",
+      "always/usually/often/never",
+      "حقيقة عامة أو عادة"
+    ],
+    "mistakes": [
+      "She go.",
+      "Does she works?",
+      "He doesn't goes."
+    ],
+    "compare": "المضارع البسيط للعادة، والمستمر لما يحدث الآن: He works every day / He is working now.",
+    "practice": [
+      [
+        "Mona ___ English every day.",
+        [
+          "study",
+          "studies",
+          "is study"
+        ],
+        "studies"
+      ],
+      [
+        "___ he play football?",
+        [
+          "Do",
+          "Does",
+          "Is"
+        ],
+        "Does"
+      ],
+      [
+        "They ___ work on Friday.",
+        [
+          "doesn't",
+          "don't",
+          "aren't"
+        ],
+        "don't"
+      ],
+      [
+        "She is ___ late.",
+        [
+          "never",
+          "never is",
+          "not never"
+        ],
+        "never"
+      ]
+    ],
+    "topicKeys": [
+      "present_simple",
+      "adverbs_frequency"
+    ],
+    "relatedOriginalIds": [
+      9,
+      16,
+      21,
+      30,
+      34,
+      38,
+      45,
+      84
+    ],
+    "relatedPracticeIds": [
+      5,
+      7,
+      25
+    ]
+  },
+  {
+    "id": "lesson-5",
+    "number": 5,
+    "titleAr": "المضارع المستمر",
+    "titleEn": "Present Continuous",
+    "summary": "يصف حدثًا جاريًا الآن أو ترتيبًا مستقبليًا مؤكدًا.",
+    "formula": "am/is/are + verb-ing",
+    "table": [
+      [
+        "I",
+        "am working",
+        "أنا أعمل الآن"
+      ],
+      [
+        "He/She/It",
+        "is working",
+        "هو/هي يعمل الآن"
+      ],
+      [
+        "You/We/They",
+        "are working",
+        "أنت/نحن/هم يعملون الآن"
+      ],
+      [
+        "Negative",
+        "isn't/aren't + ing",
+        "النفي"
+      ],
+      [
+        "Question",
+        "Am/Is/Are + subject + ing?",
+        "السؤال"
+      ]
+    ],
+    "examples": [
+      [
+        "She is reading now.",
+        "هي تقرأ الآن."
+      ],
+      [
+        "We are meeting tomorrow.",
+        "سنلتقي غدًا."
+      ],
+      [
+        "They aren't sleeping.",
+        "هم لا ينامون الآن."
+      ]
+    ],
+    "clues": [
+      "now",
+      "at the moment",
+      "Look! / Listen!",
+      "ترتيب مستقبلي محدد"
+    ],
+    "mistakes": [
+      "She reading.",
+      "He is work.",
+      "They is playing."
+    ],
+    "compare": "المضارع البسيط عادة، والمستمر الآن أو ترتيب مؤقت.",
+    "practice": [
+      [
+        "Look! It ___.",
+        [
+          "rains",
+          "is raining",
+          "rain"
+        ],
+        "is raining"
+      ],
+      [
+        "We ___ dinner now.",
+        [
+          "have",
+          "are having",
+          "has"
+        ],
+        "are having"
+      ],
+      [
+        "___ she studying?",
+        [
+          "Does",
+          "Is",
+          "Has"
+        ],
+        "Is"
+      ],
+      [
+        "I ___ my teacher tomorrow.",
+        [
+          "meet",
+          "am meeting",
+          "met"
+        ],
+        "am meeting"
+      ]
+    ],
+    "topicKeys": [
+      "present_continuous"
+    ],
+    "relatedOriginalIds": [
+      5
+    ],
+    "relatedPracticeIds": [
+      8
+    ]
+  },
+  {
+    "id": "lesson-6",
+    "number": 6,
+    "titleAr": "الماضي البسيط",
+    "titleEn": "Past Simple",
+    "summary": "يصف حدثًا انتهى في وقت ماضٍ محدد. احفظ أهم الأفعال الشاذة.",
+    "formula": "verb-ed أو التصريف الثاني | did/didn't + base verb",
+    "table": [
+      [
+        "Regular",
+        "work → worked",
+        "فعل منتظم"
+      ],
+      [
+        "Irregular",
+        "go → went; buy → bought; see → saw",
+        "فعل شاذ"
+      ],
+      [
+        "Negative",
+        "didn't + base",
+        "لم يفعل"
+      ],
+      [
+        "Question",
+        "Did + subject + base?",
+        "هل فعل؟"
+      ],
+      [
+        "Clues",
+        "yesterday, last..., ago, in 2020",
+        "كلمات دالة"
+      ]
+    ],
+    "examples": [
+      [
+        "We visited Taif last year.",
+        "زرنا الطائف العام الماضي."
+      ],
+      [
+        "She bought a book.",
+        "اشترت كتابًا."
+      ],
+      [
+        "Did you call him?",
+        "هل اتصلت به؟"
+      ]
+    ],
+    "clues": [
+      "yesterday",
+      "last night/month/year",
+      "ago",
+      "تاريخ ماضٍ منتهٍ"
+    ],
+    "mistakes": [
+      "Did you went?",
+      "She didn't called.",
+      "buyed بدل bought."
+    ],
+    "compare": "الماضي البسيط لوقت منتهٍ، والمضارع التام دون وقت ماضٍ منتهٍ.",
+    "practice": [
+      [
+        "He ___ yesterday.",
+        [
+          "arrive",
+          "arrived",
+          "has arrived"
+        ],
+        "arrived"
+      ],
+      [
+        "Did she ___ you?",
+        [
+          "called",
+          "call",
+          "calling"
+        ],
+        "call"
+      ],
+      [
+        "We didn't ___ the door.",
+        [
+          "opened",
+          "open",
+          "opening"
+        ],
+        "open"
+      ],
+      [
+        "They ___ a car last week.",
+        [
+          "buyed",
+          "bought",
+          "have bought"
+        ],
+        "bought"
+      ]
+    ],
+    "topicKeys": [
+      "past_simple"
+    ],
+    "relatedOriginalIds": [
+      4,
+      10,
+      17,
+      43,
+      60,
+      65
+    ],
+    "relatedPracticeIds": [
+      9,
+      10,
+      11
+    ]
+  },
+  {
+    "id": "lesson-7",
+    "number": 7,
+    "titleAr": "الماضي المستمر",
+    "titleEn": "Past Continuous",
+    "summary": "يصف حدثًا كان مستمرًا في وقت معين بالماضي أو قطعه حدث قصير.",
+    "formula": "was/were + verb-ing",
+    "table": [
+      [
+        "I/He/She/It",
+        "was working",
+        "مفرد"
+      ],
+      [
+        "You/We/They",
+        "were working",
+        "جمع"
+      ],
+      [
+        "when",
+        "غالبًا قبل الحدث القصير",
+        "when the phone rang"
+      ],
+      [
+        "while",
+        "غالبًا مع حدث مستمر",
+        "while I was studying"
+      ]
+    ],
+    "examples": [
+      [
+        "I was sleeping when you called.",
+        "كنت نائمًا عندما اتصلت."
+      ],
+      [
+        "They were playing at six.",
+        "كانوا يلعبون الساعة السادسة."
+      ],
+      [
+        "While she was cooking, he arrived.",
+        "بينما كانت تطبخ وصل هو."
+      ]
+    ],
+    "clues": [
+      "when",
+      "while",
+      "at eight yesterday",
+      "حدث كان جاريًا"
+    ],
+    "mistakes": [
+      "They was studying.",
+      "I was study.",
+      "استخدامه للحدث القصير بدل المستمر."
+    ],
+    "compare": "الماضي المستمر خلفية أو حدث جارٍ؛ الماضي البسيط حدث مكتمل أو مفاجئ.",
+    "practice": [
+      [
+        "It ___ when we left.",
+        [
+          "rained",
+          "was raining",
+          "is raining"
+        ],
+        "was raining"
+      ],
+      [
+        "They ___ at 9 p.m.",
+        [
+          "were studying",
+          "studied",
+          "have studied"
+        ],
+        "were studying"
+      ],
+      [
+        "While I ___, the bell rang.",
+        [
+          "worked",
+          "was working",
+          "am working"
+        ],
+        "was working"
+      ],
+      [
+        "She was reading when he ___.",
+        [
+          "arrives",
+          "arrived",
+          "was arriving"
+        ],
+        "arrived"
+      ]
+    ],
+    "topicKeys": [
+      "past_continuous"
+    ],
+    "relatedOriginalIds": [
+      66
+    ],
+    "relatedPracticeIds": [
+      26
+    ]
+  },
+  {
+    "id": "lesson-8",
+    "number": 8,
+    "titleAr": "المضارع التام",
+    "titleEn": "Present Perfect",
+    "summary": "يربط الماضي بالحاضر للتجربة أو النتيجة الحالية أو مدة بدأت في الماضي.",
+    "formula": "have/has + past participle | have/has been + verb-ing للنشاط المستمر",
+    "table": [
+      [
+        "Experience",
+        "Have you ever...?",
+        "تجربة"
+      ],
+      [
+        "Unfinished time",
+        "since / for",
+        "مدة مستمرة"
+      ],
+      [
+        "Result",
+        "already / just / yet",
+        "نتيجة حالية"
+      ],
+      [
+        "Continuous",
+        "have been + ing",
+        "نشاط مستمر"
+      ]
+    ],
+    "examples": [
+      [
+        "I have seen that film.",
+        "شاهدت ذلك الفيلم."
+      ],
+      [
+        "She has lived here for five years.",
+        "عاشت هنا خمس سنوات وما زالت."
+      ],
+      [
+        "They have been studying all day.",
+        "كانوا يدرسون طوال اليوم."
+      ]
+    ],
+    "clues": [
+      "since",
+      "for",
+      "ever/never",
+      "already/yet/just",
+      "all day"
+    ],
+    "mistakes": [
+      "I have saw.",
+      "I have visited yesterday.",
+      "استخدام been + ing مع know."
+    ],
+    "compare": "الماضي البسيط مع وقت منتهٍ؛ المضارع التام يركز على الصلة بالحاضر.",
+    "practice": [
+      [
+        "She has ___ the work.",
+        [
+          "finish",
+          "finished",
+          "finishing"
+        ],
+        "finished"
+      ],
+      [
+        "I haven't called him ___.",
+        [
+          "yet",
+          "yesterday",
+          "ago"
+        ],
+        "yet"
+      ],
+      [
+        "We have lived here ___ 2021.",
+        [
+          "for",
+          "since",
+          "from"
+        ],
+        "since"
+      ],
+      [
+        "He has been ___ all morning.",
+        [
+          "work",
+          "worked",
+          "working"
+        ],
+        "working"
+      ]
+    ],
+    "topicKeys": [
+      "present_perfect",
+      "present_perfect_continuous"
+    ],
+    "relatedOriginalIds": [
+      19,
+      31,
+      35,
+      41,
+      47,
+      83,
+      96
+    ],
+    "relatedPracticeIds": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      64
+    ]
+  },
+  {
+    "id": "lesson-9",
+    "number": 9,
+    "titleAr": "الماضي التام",
+    "titleEn": "Past Perfect",
+    "summary": "يستخدم لترتيب حدثين في الماضي: الحدث الأسبق بصيغة had + التصريف الثالث.",
+    "formula": "had + past participle",
+    "table": [
+      [
+        "Earlier event",
+        "had + PP",
+        "الحدث الأسبق"
+      ],
+      [
+        "Later event",
+        "past simple",
+        "الحدث الأحدث"
+      ],
+      [
+        "Common words",
+        "before, after, already, by the time",
+        "كلمات دالة"
+      ]
+    ],
+    "examples": [
+      [
+        "The bus had left before we arrived.",
+        "كانت الحافلة قد غادرت قبل وصولنا."
+      ],
+      [
+        "She remembered she had locked the door.",
+        "تذكرت أنها أغلقت الباب."
+      ],
+      [
+        "By six, they had finished.",
+        "بحلول السادسة كانوا قد انتهوا."
+      ]
+    ],
+    "clues": [
+      "before/after",
+      "by the time",
+      "حدثان ماضيان مع ترتيب واضح"
+    ],
+    "mistakes": [
+      "had went بدل had gone.",
+      "استخدام had للحدثين دون حاجة.",
+      "نسيان التصريف الثالث."
+    ],
+    "compare": "الماضي البسيط يذكر حدثًا ماضيًا؛ الماضي التام يوضح أنه سبق حدثًا ماضيًا آخر.",
+    "practice": [
+      [
+        "The train ___ before we came.",
+        [
+          "left",
+          "had left",
+          "has left"
+        ],
+        "had left"
+      ],
+      [
+        "She had ___ dinner.",
+        [
+          "ate",
+          "eaten",
+          "eat"
+        ],
+        "eaten"
+      ],
+      [
+        "By noon, we ___ the task.",
+        [
+          "had completed",
+          "completed",
+          "complete"
+        ],
+        "had completed"
+      ],
+      [
+        "After he had called, he ___.",
+        [
+          "left",
+          "had left",
+          "leaves"
+        ],
+        "left"
+      ]
+    ],
+    "topicKeys": [
+      "past_perfect"
+    ],
+    "relatedOriginalIds": [
+      42,
+      73
+    ],
+    "relatedPracticeIds": [
+      33,
+      65
+    ]
+  },
+  {
+    "id": "lesson-10",
+    "number": 10,
+    "titleAr": "المستقبل",
+    "titleEn": "Future Forms",
+    "summary": "اختر will أو going to أو المضارع المستمر بحسب المعنى: قرار أو توقع، خطة، أو ترتيب.",
+    "formula": "will + base | am/is/are going to + base | am/is/are + ing",
+    "table": [
+      [
+        "will",
+        "قرار لحظي/توقع/وعد",
+        "I will help."
+      ],
+      [
+        "going to",
+        "خطة أو دليل واضح",
+        "I am going to study."
+      ],
+      [
+        "Present continuous",
+        "ترتيب مؤكد",
+        "We are meeting at 7."
+      ],
+      [
+        "Time clause",
+        "when/as soon as + present",
+        "when he arrives"
+      ]
+    ],
+    "examples": [
+      [
+        "I think it will rain.",
+        "أعتقد أنها ستمطر."
+      ],
+      [
+        "We are going to travel.",
+        "نخطط للسفر."
+      ],
+      [
+        "I am seeing the doctor tomorrow.",
+        "سأقابل الطبيب غدًا."
+      ]
+    ],
+    "clues": [
+      "tomorrow/next week",
+      "خطة مسبقة",
+      "موعد محدد",
+      "توقع أو قرار فوري"
+    ],
+    "mistakes": [
+      "will to go.",
+      "when he will arrive.",
+      "is going go."
+    ],
+    "compare": "going to للخطة، المضارع المستمر للترتيب المحدد، will للتوقع أو القرار اللحظي.",
+    "practice": [
+      [
+        "I think she ___ pass.",
+        [
+          "will",
+          "is",
+          "did"
+        ],
+        "will"
+      ],
+      [
+        "They ___ buy a house; it is their plan.",
+        [
+          "are going to",
+          "will have",
+          "were"
+        ],
+        "are going to"
+      ],
+      [
+        "We ___ the manager at ten tomorrow.",
+        [
+          "meet",
+          "are meeting",
+          "met"
+        ],
+        "are meeting"
+      ],
+      [
+        "Call me when you ___.",
+        [
+          "will arrive",
+          "arrive",
+          "arrived"
+        ],
+        "arrive"
+      ]
+    ],
+    "topicKeys": [
+      "future_forms"
+    ],
+    "relatedOriginalIds": [
+      8,
+      37,
+      54,
+      69,
+      70,
+      101,
+      110
+    ],
+    "relatedPracticeIds": [
+      23,
+      24,
+      34
+    ]
+  },
+  {
+    "id": "lesson-11",
+    "number": 11,
+    "titleAr": "أدوات التعريف والتنكير",
+    "titleEn": "Articles",
+    "summary": "اختيار a/an يعتمد على الصوت، وthe لشيء محدد أو فريد، وأحيانًا لا نستخدم أداة.",
+    "formula": "a + consonant sound | an + vowel sound | the + specific/unique noun | zero article",
+    "table": [
+      [
+        "a",
+        "a car, a university",
+        "صوت ساكن"
+      ],
+      [
+        "an",
+        "an apple, an hour",
+        "صوت متحرك"
+      ],
+      [
+        "the",
+        "the sun, the book on the desk",
+        "محدد/فريد"
+      ],
+      [
+        "—",
+        "by bus, at school, plural/general",
+        "دون أداة"
+      ]
+    ],
+    "examples": [
+      [
+        "She is a nurse.",
+        "هي ممرضة."
+      ],
+      [
+        "He ate an orange.",
+        "أكل برتقالة."
+      ],
+      [
+        "The moon is bright.",
+        "القمر ساطع."
+      ]
+    ],
+    "clues": [
+      "اسم مفرد معدود غير محدد",
+      "شيء معروف للطرفين",
+      "صوت أول الكلمة"
+    ],
+    "mistakes": [
+      "an university.",
+      "a hour.",
+      "استخدام the مع كلام عام بلا حاجة."
+    ],
+    "compare": "a/an لشيء واحد غير محدد، the لشيء محدد.",
+    "practice": [
+      [
+        "He is ___ engineer.",
+        [
+          "a",
+          "an",
+          "the"
+        ],
+        "an"
+      ],
+      [
+        "She studies at ___ university.",
+        [
+          "a",
+          "an",
+          "the"
+        ],
+        "a"
+      ],
+      [
+        "___ earth goes around the sun.",
+        [
+          "A",
+          "An",
+          "The"
+        ],
+        "The"
+      ],
+      [
+        "I go to work by ___ car.",
+        [
+          "a",
+          "the",
+          "—"
+        ],
+        "—"
+      ]
+    ],
+    "topicKeys": [
+      "articles"
+    ],
+    "relatedOriginalIds": [
+      87
+    ],
+    "relatedPracticeIds": [
+      12,
+      35,
+      36
+    ]
+  },
+  {
+    "id": "lesson-12",
+    "number": 12,
+    "titleAr": "المعدود وغير المعدود",
+    "titleEn": "Countable & Uncountable Nouns",
+    "summary": "معرفة نوع الاسم أساس اختيار many/much/few/little وبعض/أي.",
+    "formula": "many/few/a few + plural countable | much/little/a little + uncountable",
+    "table": [
+      [
+        "many",
+        "many books",
+        "معدود جمع"
+      ],
+      [
+        "much",
+        "much water",
+        "غير معدود"
+      ],
+      [
+        "few",
+        "قليل غير كافٍ",
+        "negative idea"
+      ],
+      [
+        "a few",
+        "بعض/قليل كافٍ",
+        "positive idea"
+      ],
+      [
+        "little",
+        "قليل غير كافٍ لغير المعدود",
+        "negative"
+      ],
+      [
+        "a little",
+        "بعض لغير المعدود",
+        "positive"
+      ],
+      [
+        "some/any",
+        "some مثبت؛ any غالبًا سؤال/نفي",
+        "عام"
+      ],
+      [
+        "enough/too",
+        "كافٍ/أكثر من اللازم",
+        "quantity"
+      ]
+    ],
+    "examples": [
+      [
+        "We have a few chairs.",
+        "لدينا بعض الكراسي."
+      ],
+      [
+        "There is little time.",
+        "الوقت قليل جدًا."
+      ],
+      [
+        "Is there any milk?",
+        "هل يوجد حليب؟"
+      ]
+    ],
+    "clues": [
+      "هل الاسم له جمع؟",
+      "هل المعنى إيجابي أم سلبي؟",
+      "هل الجملة سؤال أو نفي؟"
+    ],
+    "mistakes": [
+      "many water.",
+      "much students.",
+      "few sugar."
+    ],
+    "compare": "few/little يوحيان بعدم الكفاية؛ a few/a little يوحيان بوجود كمية مفيدة.",
+    "practice": [
+      [
+        "How ___ books?",
+        [
+          "much",
+          "many",
+          "little"
+        ],
+        "many"
+      ],
+      [
+        "There isn't ___ water.",
+        [
+          "many",
+          "much",
+          "few"
+        ],
+        "much"
+      ],
+      [
+        "I have ___ friends here.",
+        [
+          "a few",
+          "a little",
+          "much"
+        ],
+        "a few"
+      ],
+      [
+        "The tea has ___ sugar; it is not sweet.",
+        [
+          "little",
+          "few",
+          "many"
+        ],
+        "little"
+      ]
+    ],
+    "topicKeys": [
+      "quantifiers"
+    ],
+    "relatedOriginalIds": [
+      2,
+      44,
+      48,
+      71,
+      86,
+      115
+    ],
+    "relatedPracticeIds": [
+      13,
+      14,
+      15,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "id": "lesson-13",
+    "number": 13,
+    "titleAr": "المقارنة والتفضيل",
+    "titleEn": "Comparatives & Superlatives",
+    "summary": "استخدم المقارنة بين شيئين والتفضيل بين ثلاثة أو أكثر أو داخل مجموعة.",
+    "formula": "short adj + er/est | more/most + long adj | better/best; worse/worst",
+    "table": [
+      [
+        "small",
+        "smaller",
+        "the smallest"
+      ],
+      [
+        "beautiful",
+        "more beautiful",
+        "the most beautiful"
+      ],
+      [
+        "good",
+        "better",
+        "the best"
+      ],
+      [
+        "bad",
+        "worse",
+        "the worst"
+      ],
+      [
+        "as...as",
+        "as tall as",
+        "مساواة"
+      ]
+    ],
+    "examples": [
+      [
+        "Ali is taller than Omar.",
+        "علي أطول من عمر."
+      ],
+      [
+        "This is the most useful lesson.",
+        "هذا أكثر درس فائدة."
+      ],
+      [
+        "My result is better.",
+        "نتيجتي أفضل."
+      ]
+    ],
+    "clues": [
+      "than",
+      "in the class/world",
+      "of all",
+      "as...as"
+    ],
+    "mistakes": [
+      "more taller.",
+      "the most highest.",
+      "gooder/bestest."
+    ],
+    "compare": "comparative + than للمقارنة، superlative + the للتفضيل.",
+    "practice": [
+      [
+        "This box is ___ than that one.",
+        [
+          "heavy",
+          "heavier",
+          "heaviest"
+        ],
+        "heavier"
+      ],
+      [
+        "She is ___ student in class.",
+        [
+          "the best",
+          "better",
+          "best"
+        ],
+        "the best"
+      ],
+      [
+        "The book is ___ interesting than the film.",
+        [
+          "more",
+          "most",
+          "many"
+        ],
+        "more"
+      ],
+      [
+        "He is as tall ___ me.",
+        [
+          "than",
+          "as",
+          "like"
+        ],
+        "as"
+      ]
+    ],
+    "topicKeys": [
+      "comparison"
+    ],
+    "relatedOriginalIds": [
+      18,
+      24,
+      28,
+      39,
+      80
+    ],
+    "relatedPracticeIds": [
+      16,
+      17
+    ]
+  },
+  {
+    "id": "lesson-14",
+    "number": 14,
+    "titleAr": "الأفعال الناقصة",
+    "titleEn": "Modal Verbs",
+    "summary": "تعبر عن القدرة والنصيحة والاحتمال والإلزام، ويأتي بعدها الفعل الأساسي.",
+    "formula": "modal + base verb | modal + not + base verb",
+    "table": [
+      [
+        "can/could",
+        "قدرة/طلب",
+        "can swim"
+      ],
+      [
+        "should",
+        "نصيحة",
+        "should rest"
+      ],
+      [
+        "must",
+        "إلزام قوي/استنتاج",
+        "must go"
+      ],
+      [
+        "have to",
+        "اضطرار خارجي",
+        "have to work"
+      ],
+      [
+        "may/might",
+        "احتمال",
+        "might rain"
+      ],
+      [
+        "had to",
+        "اضطرار ماضٍ",
+        "had to leave"
+      ]
+    ],
+    "examples": [
+      [
+        "You must wear a seat belt.",
+        "يجب أن تربط الحزام."
+      ],
+      [
+        "She might come.",
+        "قد تأتي."
+      ],
+      [
+        "Could you help me?",
+        "هل يمكنك مساعدتي؟"
+      ]
+    ],
+    "clues": [
+      "قدرة",
+      "نصيحة",
+      "منع",
+      "احتمال",
+      "إلزام"
+    ],
+    "mistakes": [
+      "can to go.",
+      "musted.",
+      "shoulds."
+    ],
+    "compare": "must إلزام من المتكلم/قاعدة قوية، have to اضطرار أو قاعدة خارجية؛ might أقل يقينًا.",
+    "practice": [
+      [
+        "You ___ see a doctor.",
+        [
+          "should",
+          "should to",
+          "are should"
+        ],
+        "should"
+      ],
+      [
+        "We ___ leave yesterday.",
+        [
+          "had to",
+          "musted",
+          "have to"
+        ],
+        "had to"
+      ],
+      [
+        "It ___ snow tonight.",
+        [
+          "might",
+          "must to",
+          "can to"
+        ],
+        "might"
+      ],
+      [
+        "You ___ smoke here.",
+        [
+          "mustn't",
+          "don't have to",
+          "mustn't to"
+        ],
+        "mustn't"
+      ]
+    ],
+    "topicKeys": [
+      "modals",
+      "polite_requests",
+      "ability"
+    ],
+    "relatedOriginalIds": [
+      15,
+      29,
+      36,
+      50,
+      58,
+      68,
+      76,
+      102,
+      104,
+      111,
+      113
+    ],
+    "relatedPracticeIds": [
+      18,
+      19,
+      41,
+      42,
+      43,
+      44,
+      67
+    ]
+  },
+  {
+    "id": "lesson-15",
+    "number": 15,
+    "titleAr": "حروف الجر والأفعال المركبة",
+    "titleEn": "Prepositions & Phrasal Verbs",
+    "summary": "احفظ حرف الجر داخل العبارة لا منفردًا، وانتبه للأفعال المركبة التي يتغير معناها بالحرف.",
+    "formula": "in/on/at للوقت والمكان | verb + preposition/particle",
+    "table": [
+      [
+        "at",
+        "at 7, at home",
+        "وقت محدد/نقطة"
+      ],
+      [
+        "on",
+        "on Monday, on the table",
+        "يوم/سطح"
+      ],
+      [
+        "in",
+        "in July, in Riyadh",
+        "فترة/داخل"
+      ],
+      [
+        "movement",
+        "to, into, through, across",
+        "حركة"
+      ],
+      [
+        "phrasal",
+        "look after, get on, pick up",
+        "تعبيرات ثابتة"
+      ]
+    ],
+    "examples": [
+      [
+        "The class starts at nine.",
+        "يبدأ الدرس التاسعة."
+      ],
+      [
+        "The keys are on the desk.",
+        "المفاتيح على المكتب."
+      ],
+      [
+        "Please look after my bag.",
+        "اعتنِ بحقيبتي."
+      ]
+    ],
+    "clues": [
+      "وقت أم مكان أم حركة؟",
+      "تركيب ثابت بعد good/pay/look/get.",
+      "وجود ضمير مع فعل قابل للفصل."
+    ],
+    "mistakes": [
+      "in Monday.",
+      "good in English بدل good at.",
+      "pick up it بدل pick it up."
+    ],
+    "compare": "through داخل ممر/مكان، across من جانب إلى آخر، over فوق.",
+    "practice": [
+      [
+        "We meet ___ Friday.",
+        [
+          "at",
+          "on",
+          "in"
+        ],
+        "on"
+      ],
+      [
+        "She is good ___ maths.",
+        [
+          "at",
+          "in",
+          "on"
+        ],
+        "at"
+      ],
+      [
+        "Can you look ___ the child?",
+        [
+          "after",
+          "up",
+          "on"
+        ],
+        "after"
+      ],
+      [
+        "Pick ___ up.",
+        [
+          "it",
+          "up it",
+          "it to"
+        ],
+        "it"
+      ]
+    ],
+    "topicKeys": [
+      "prepositions",
+      "phrasal_verbs"
+    ],
+    "relatedOriginalIds": [
+      12,
+      32,
+      46,
+      51,
+      52,
+      57,
+      75,
+      116,
+      117
+    ],
+    "relatedPracticeIds": [
+      20,
+      21,
+      22,
+      45,
+      46,
+      69
+    ]
+  },
+  {
+    "id": "lesson-16",
+    "number": 16,
+    "titleAr": "صياغة السؤال والنفي",
+    "titleEn": "Questions & Negatives",
+    "summary": "حدد نوع الفعل أولًا: to be أو فعل عادي أو modal؛ ثم اختر المساعد والترتيب.",
+    "formula": "Be + subject? | Do/Does/Did + subject + base? | Modal + subject + base?",
+    "table": [
+      [
+        "To be",
+        "Is he ready?",
+        "قدّم to be"
+      ],
+      [
+        "Present verb",
+        "Does she work?",
+        "does + base"
+      ],
+      [
+        "Past verb",
+        "Did they come?",
+        "did + base"
+      ],
+      [
+        "Modal",
+        "Can you swim?",
+        "modal + subject"
+      ],
+      [
+        "Question word",
+        "Where do you live?",
+        "أداة + مساعد"
+      ],
+      [
+        "Indirect",
+        "Do you know where he lives?",
+        "ترتيب خبري"
+      ]
+    ],
+    "examples": [
+      [
+        "Are they at home?",
+        "هل هم في المنزل؟"
+      ],
+      [
+        "Why did she leave?",
+        "لماذا غادرت؟"
+      ],
+      [
+        "Can you tell me where the bank is?",
+        "هل تخبرني أين البنك؟"
+      ]
+    ],
+    "clues": [
+      "نوع الفعل",
+      "زمن الجملة",
+      "كلمة السؤال المطلوبة",
+      "هل السؤال مباشر أم غير مباشر؟"
+    ],
+    "mistakes": [
+      "Does he works?",
+      "Where is he lives?",
+      "Do you are ready?"
+    ],
+    "compare": "السؤال المباشر يقلب الترتيب، غير المباشر يعيد الترتيب الخبري.",
+    "practice": [
+      [
+        "___ she work here?",
+        [
+          "Does",
+          "Is",
+          "Did"
+        ],
+        "Does"
+      ],
+      [
+        "Where ___ they go yesterday?",
+        [
+          "do",
+          "did",
+          "are"
+        ],
+        "did"
+      ],
+      [
+        "Can he ___?",
+        [
+          "swims",
+          "swim",
+          "to swim"
+        ],
+        "swim"
+      ],
+      [
+        "Do you know where she ___?",
+        [
+          "lives",
+          "does live",
+          "is live"
+        ],
+        "lives"
+      ]
+    ],
+    "topicKeys": [
+      "questions_negatives",
+      "question_words",
+      "short_answers",
+      "question_tags",
+      "indirect_questions"
+    ],
+    "relatedOriginalIds": [
+      13,
+      20,
+      22,
+      49,
+      85,
+      97
+    ],
+    "relatedPracticeIds": [
+      6,
+      61,
+      62
+    ]
+  },
+  {
+    "id": "lesson-17",
+    "number": 17,
+    "titleAr": "المصدر وGerund",
+    "titleEn": "Infinitive & Gerund",
+    "summary": "احفظ النمط الذي يأتي بعد الأفعال الشائعة، ولا تعتمد على الترجمة العربية فقط.",
+    "formula": "to + base verb | verb-ing",
+    "table": [
+      [
+        "to-infinitive",
+        "want, decide, hope, refuse, would like",
+        "want to go"
+      ],
+      [
+        "gerund",
+        "enjoy, finish, avoid, mind",
+        "enjoy reading"
+      ],
+      [
+        "both",
+        "like, love, start",
+        "قد يأتي الاثنان"
+      ],
+      [
+        "let",
+        "let + object + base",
+        "let him go"
+      ],
+      [
+        "preposition",
+        "بعد حرف الجر نستخدم ing",
+        "good at drawing"
+      ]
+    ],
+    "examples": [
+      [
+        "I want to learn.",
+        "أريد أن أتعلم."
+      ],
+      [
+        "She enjoys cooking.",
+        "تستمتع بالطبخ."
+      ],
+      [
+        "He refused to answer.",
+        "رفض الإجابة."
+      ]
+    ],
+    "clues": [
+      "الفعل السابق للفراغ",
+      "وجود حرف جر قبل الفراغ",
+      "وجود let أو allow"
+    ],
+    "mistakes": [
+      "enjoy to read.",
+      "refuse talking.",
+      "let him to go."
+    ],
+    "compare": "used to + base عادة ماضية، be used to + noun/ing اعتاد على.",
+    "practice": [
+      [
+        "They enjoy ___.",
+        [
+          "swim",
+          "swimming",
+          "to swam"
+        ],
+        "swimming"
+      ],
+      [
+        "I decided ___ early.",
+        [
+          "leave",
+          "to leave",
+          "leaving to"
+        ],
+        "to leave"
+      ],
+      [
+        "Let her ___.",
+        [
+          "speak",
+          "to speak",
+          "speaking"
+        ],
+        "speak"
+      ],
+      [
+        "He is good at ___.",
+        [
+          "draw",
+          "drawing",
+          "to draw"
+        ],
+        "drawing"
+      ]
+    ],
+    "topicKeys": [
+      "gerund_infinitive",
+      "causatives",
+      "used_to"
+    ],
+    "relatedOriginalIds": [
+      1,
+      3,
+      59,
+      61,
+      64,
+      67,
+      91,
+      98,
+      108,
+      109,
+      112
+    ],
+    "relatedPracticeIds": [
+      47,
+      48,
+      49,
+      50,
+      51,
+      66
+    ]
+  },
+  {
+    "id": "lesson-18",
+    "number": 18,
+    "titleAr": "الصفات والظروف",
+    "titleEn": "Adjectives & Adverbs",
+    "summary": "الصفة تصف اسمًا أو تأتي بعد أفعال الربط، والظرف يصف كيفية حدوث الفعل.",
+    "formula": "adjective + noun / be-look-feel + adjective | verb + adverb",
+    "table": [
+      [
+        "good",
+        "صفة",
+        "a good student"
+      ],
+      [
+        "well",
+        "ظرف",
+        "speaks well"
+      ],
+      [
+        "-ed",
+        "شعور الشخص",
+        "interested"
+      ],
+      [
+        "-ing",
+        "الشيء المسبب",
+        "interesting"
+      ],
+      [
+        "look/feel/seem",
+        "يتبعها صفة",
+        "looks tired"
+      ]
+    ],
+    "examples": [
+      [
+        "He is a careful driver.",
+        "هو سائق حذر."
+      ],
+      [
+        "He drives carefully.",
+        "يقود بحذر."
+      ],
+      [
+        "The film was exciting; we were excited.",
+        "الفيلم مشوق وكنا متحمسين."
+      ]
+    ],
+    "clues": [
+      "هل الفراغ يصف اسمًا أم فعلًا؟",
+      "هل المقصود شعور شخص أم صفة شيء؟"
+    ],
+    "mistakes": [
+      "She sings good.",
+      "I am boring عندما تقصد أشعر بالملل.",
+      "He looks sadly بدل sad."
+    ],
+    "compare": "good صفة، well ظرف؛ bored شعور، boring سبب الشعور.",
+    "practice": [
+      [
+        "She speaks ___.",
+        [
+          "quiet",
+          "quietly",
+          "quietness"
+        ],
+        "quietly"
+      ],
+      [
+        "The news was ___.",
+        [
+          "surprised",
+          "surprising",
+          "surprisingly"
+        ],
+        "surprising"
+      ],
+      [
+        "We were ___.",
+        [
+          "excited",
+          "exciting",
+          "excite"
+        ],
+        "excited"
+      ],
+      [
+        "He looks ___.",
+        [
+          "tired",
+          "tiredly",
+          "tire"
+        ],
+        "tired"
+      ]
+    ],
+    "topicKeys": [
+      "adjectives_adverbs"
+    ],
+    "relatedOriginalIds": [
+      72,
+      92,
+      94,
+      100
+    ],
+    "relatedPracticeIds": [
+      52,
+      53,
+      54
+    ]
+  },
+  {
+    "id": "lesson-19",
+    "number": 19,
+    "titleAr": "الروابط والشرط والمبني للمجهول وضمائر الوصل",
+    "titleEn": "Linkers, Conditionals, Passive & Relative Clauses",
+    "summary": "هذه القواعد تربط الأفكار وتبني جملًا أطول، لكنها تظل أساسية في الاختبار التحريري.",
+    "formula": "because/so/but/although | If + present, will | If + past, would | be + PP | who/which/that/whose/where",
+    "table": [
+      [
+        "because",
+        "سبب",
+        "I stayed because I was ill."
+      ],
+      [
+        "so",
+        "نتيجة",
+        "I was ill, so I stayed."
+      ],
+      [
+        "but/although",
+        "تعارض",
+        "I tried, but I failed."
+      ],
+      [
+        "First conditional",
+        "If + present, will",
+        "احتمال واقعي"
+      ],
+      [
+        "Second conditional",
+        "If + past, would/could",
+        "افتراض"
+      ],
+      [
+        "Passive",
+        "be + past participle",
+        "The car was repaired."
+      ],
+      [
+        "Relative",
+        "who/which/whose/where",
+        "ربط اسم بجملة"
+      ]
+    ],
+    "examples": [
+      [
+        "If you study, you will improve.",
+        "إذا درست ستتحسن."
+      ],
+      [
+        "If I had time, I would travel.",
+        "لو كان لدي وقت لسافرت."
+      ],
+      [
+        "The bridge was built in 2010.",
+        "بُني الجسر عام 2010."
+      ],
+      [
+        "The woman who called is my teacher.",
+        "المرأة التي اتصلت معلمتي."
+      ]
+    ],
+    "clues": [
+      "سبب/نتيجة/تعارض",
+      "نوع الشرط",
+      "الفاعل ينفذ أم يتلقى الفعل؟",
+      "شخص/شيء/مكان/ملكية"
+    ],
+    "mistakes": [
+      "If it will rain...",
+      "The car repaired by... دون was.",
+      "the place who..."
+    ],
+    "compare": "because يقدم السبب، so يقدم النتيجة؛ الشرط الأول ممكن، والثاني افتراضي.",
+    "practice": [
+      [
+        "I stayed home ___ I was ill.",
+        [
+          "because",
+          "so",
+          "but"
+        ],
+        "because"
+      ],
+      [
+        "If she comes, we ___ start.",
+        [
+          "will",
+          "would",
+          "had"
+        ],
+        "will"
+      ],
+      [
+        "The letters were ___ yesterday.",
+        [
+          "send",
+          "sent",
+          "sending"
+        ],
+        "sent"
+      ],
+      [
+        "The man ___ works here is Ali.",
+        [
+          "who",
+          "where",
+          "whose"
+        ],
+        "who"
+      ]
+    ],
+    "topicKeys": [
+      "linkers_conditionals",
+      "passive_voice",
+      "relative_clauses",
+      "reported_speech"
+    ],
+    "relatedOriginalIds": [
+      53,
+      56,
+      63,
+      74,
+      77,
+      78,
+      79,
+      81,
+      90,
+      93,
+      95,
+      99
+    ],
+    "relatedPracticeIds": [
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      63
+    ]
+  },
+  {
+    "id": "lesson-20",
+    "number": 20,
+    "titleAr": "استراتيجية حل الاختبار التحريري",
+    "titleEn": "Written Test Strategy",
+    "summary": "الهدف ليس تخمين الشكل المألوف، بل بناء قرار نحوي واضح في خطوات قصيرة.",
+    "formula": "Read → Find clue → Identify subject/time/word type → Eliminate → Re-read",
+    "table": [
+      [
+        "1",
+        "اقرأ الجملة كاملة",
+        "لا تنظر إلى الفراغ وحده"
+      ],
+      [
+        "2",
+        "ابحث عن الكلمة الدالة",
+        "yesterday / every day / since"
+      ],
+      [
+        "3",
+        "حدد الفاعل",
+        "مفرد أم جمع؟"
+      ],
+      [
+        "4",
+        "لاحظ جانبي الفراغ",
+        "فعل أم اسم أم صفة أم حرف جر؟"
+      ],
+      [
+        "5",
+        "استبعد المخالف نحويًا",
+        "مثل فعل ماضٍ بعد did"
+      ],
+      [
+        "6",
+        "اقرأ الجملة بعد الإجابة",
+        "تأكد من المعنى والطبيعية"
+      ],
+      [
+        "7",
+        "لا تغيّر إجابتك بلا سبب",
+        "اكتب السبب النحوي أولًا"
+      ]
+    ],
+    "examples": [
+      [
+        "She ___ every day. → every day + she → goes.",
+        "كل يوم + فاعل مفرد = goes."
+      ],
+      [
+        "Did he ___? → بعد did فعل أساسي = go.",
+        "بعد did نستخدم go."
+      ],
+      [
+        "The ___ lesson → نحتاج صفة قبل الاسم.",
+        "قبل الاسم نحتاج صفة."
+      ]
+    ],
+    "clues": [
+      "علامة الزمن",
+      "نوع الفاعل",
+      "نوع الكلمة المطلوبة",
+      "تركيب ثابت"
+    ],
+    "mistakes": [
+      "اختيار الأطول لأنه يبدو رسميًا.",
+      "الاعتماد على الترجمة الحرفية.",
+      "تغيير الإجابة بسبب القلق فقط."
+    ],
+    "compare": "الحل المنهجي أبطأ قليلًا في البداية لكنه يقلل الأخطاء ويصبح أسرع مع التدريب.",
+    "practice": [
+      [
+        "Sentence: He ___ yesterday. What is the strongest clue?",
+        [
+          "He",
+          "yesterday",
+          "the blank"
+        ],
+        "yesterday"
+      ],
+      [
+        "After does, the verb should be ___.",
+        [
+          "past",
+          "base form",
+          "verb-ing"
+        ],
+        "base form"
+      ],
+      [
+        "Before a singular countable noun, you may need ___.",
+        [
+          "a/an",
+          "many",
+          "did"
+        ],
+        "a/an"
+      ],
+      [
+        "Best final step?",
+        [
+          "Choose the longest option",
+          "Re-read the completed sentence",
+          "Change the answer"
+        ],
+        "Re-read the completed sentence"
+      ]
+    ],
+    "topicKeys": [],
+    "relatedOriginalIds": [],
+    "relatedPracticeIds": []
+  }
+]
