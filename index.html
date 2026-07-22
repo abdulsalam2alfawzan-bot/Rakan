@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>مراجعة اختبار اللغة الإنجليزية التحريري</title>
+  <meta name="description" content="منصة مراجعة وتأسيس لاختبار اللغة الإنجليزية التحريري لدخول المعهد">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+<header class="site-header">
+  <div class="brand" role="button" tabindex="0" data-view="home" aria-label="العودة للرئيسية">
+    <span class="brand-mark" aria-hidden="true">A✓</span>
+    <span><strong>أساسيات الإنجليزية</strong><small>مراجعة اختبار دخول المعهد</small></span>
+  </div>
+  <nav class="top-nav" aria-label="التنقل الرئيسي">
+    <button data-view="home">الرئيسية</button>
+    <button data-view="original">الاختبار الأصلي</button>
+    <button data-view="practice">اختبر نفسك</button>
+    <button data-view="lessons">الدروس</button>
+    <button data-view="results">النتائج</button>
+  </nav>
+  <div class="header-tools">
+    <button id="fontDown" class="icon-btn" title="تصغير النص" aria-label="تصغير النص">A−</button>
+    <button id="fontUp" class="icon-btn" title="تكبير النص" aria-label="تكبير النص">A+</button>
+    <button id="themeToggle" class="icon-btn" title="الوضع الليلي" aria-label="تبديل الوضع الليلي">◐</button>
+  </div>
+</header>
+
+<main id="main">
+  <section id="homeView" class="view active" aria-labelledby="homeTitle">
+    <div class="hero">
+      <div>
+        <span class="eyebrow">مراجعة + تأسيس + تدريب</span>
+        <h1 id="homeTitle">استعد للاختبار التحريري بفهم القاعدة، لا بحفظ الإجابة</h1>
+        <p>أسئلة الملف الأصلي، اختبار تجريبي من 70 سؤالًا، وعشرون درسًا تأسيسيًا مترابطًا. لا توجد أسئلة استماع أو محادثة أو مقابلات وظيفية.</p>
+        <div class="hero-actions">
+          <button class="primary-btn" data-view="original">ابدأ بأسئلة الملف الأصلي</button>
+          <button class="secondary-btn" data-view="lessons">راجع القواعد أولًا</button>
+        </div>
+      </div>
+      <div class="hero-panel" aria-label="ملخص المحتوى">
+        <div><strong id="originalCount">117</strong><span>سؤالًا ظاهرًا في PDF</span></div>
+        <div><strong>70</strong><span>سؤالًا تجريبيًا جديدًا</span></div>
+        <div><strong>20</strong><span>وحدة تأسيسية</span></div>
+      </div>
+    </div>
+
+    <div class="main-cards">
+      <article class="main-card">
+        <span class="card-icon" aria-hidden="true">📄</span>
+        <h2>أسئلة الاختبار الأصلي</h2>
+        <p>جميع الأسئلة القابلة للقراءة من صفحات PDF، مع رقم الصفحة والقاعدة والترجمة والتفسير.</p>
+        <button class="primary-btn" data-view="original">فتح المراجعة</button>
+      </article>
+      <article class="main-card">
+        <span class="card-icon" aria-hidden="true">🧪</span>
+        <h2>اختبر نفسك – 70 سؤالًا</h2>
+        <p>اختبار جديد متدرج: 25 سهلًا، 30 متوسطًا، و15 أعلى قليلًا من المستوى الأساسي.</p>
+        <button class="primary-btn" data-view="practice">بدء الاختبار التجريبي</button>
+      </article>
+      <article class="main-card">
+        <span class="card-icon" aria-hidden="true">📚</span>
+        <h2>شرح أساسيات اللغة</h2>
+        <p>دورة مختصرة من تكوين الجملة إلى استراتيجية حل الاختبار، مع أمثلة وتمارين مترجمة.</p>
+        <button class="primary-btn" data-view="lessons">فتح الدروس</button>
+      </article>
+    </div>
+
+    <div class="home-grid">
+      <article class="info-card">
+        <h2>كيف تستخدم الموقع؟</h2>
+        <ol>
+          <li>ابدأ بوضع الدراسة لفهم طريقة الحل.</li>
+          <li>افتح الدرس المرتبط بكل خطأ.</li>
+          <li>نفّذ الاختبار التجريبي بوضع الاختبار.</li>
+          <li>أعد الأسئلة الخاطئة حتى تختفي نقاط الضعف.</li>
+        </ol>
+      </article>
+      <article class="info-card warning">
+        <h2>تنبيه مهم</h2>
+        <p>النتائج تدريبية وليست نتيجة رسمية، ولا تعني القبول أو الاجتياز النهائي؛ لأن معيار الاجتياز الرسمي يحدده المعهد.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="quizView" class="view" aria-labelledby="quizTitle">
+    <div class="section-heading">
+      <div>
+        <span id="quizEyebrow" class="eyebrow"></span>
+        <h1 id="quizTitle"></h1>
+        <p id="quizDescription"></p>
+      </div>
+      <button class="secondary-btn" data-view="home">العودة للرئيسية</button>
+    </div>
+
+    <div class="quiz-toolbar">
+      <fieldset class="mode-switch">
+        <legend>طريقة الحل</legend>
+        <label><input type="radio" name="quizMode" value="study" checked> وضع الدراسة</label>
+        <label><input type="radio" name="quizMode" value="test"> وضع الاختبار</label>
+      </fieldset>
+      <label class="field">تصفية حسب القاعدة
+        <select id="topicFilter"><option value="">جميع القواعد</option></select>
+      </label>
+      <button id="saveProgress" class="secondary-btn">حفظ ومتابعة لاحقًا</button>
+      <button id="submitQuiz" class="danger-btn">تسليم الاختبار</button>
+    </div>
+
+    <div class="progress-wrap" aria-label="تقدم الاختبار">
+      <div class="progress-meta"><span id="questionCounter"></span><span id="answeredCounter"></span><span id="timer"></span></div>
+      <div class="progress-track"><span id="progressBar"></span></div>
+    </div>
+
+    <div class="quiz-layout">
+      <aside class="question-map-panel">
+        <h2>أرقام الأسئلة</h2>
+        <div class="map-legend"><span class="answered-dot">مجاب</span><span class="review-dot">للمراجعة</span></div>
+        <div id="questionMap" class="question-map" aria-label="قائمة الأسئلة"></div>
+      </aside>
+
+      <article class="question-card" id="questionCard">
+        <div class="question-meta">
+          <span id="sourceBadge" class="badge"></span>
+          <span id="pageBadge" class="badge muted"></span>
+          <span id="topicBadge" class="badge outline"></span>
+          <span id="levelBadge" class="badge outline"></span>
+        </div>
+        <h2 id="questionText" class="english question-text" dir="ltr"></h2>
+        <div id="sourceNote" class="source-note" hidden></div>
+        <div id="optionsList" class="options-list" role="radiogroup"></div>
+        <div class="question-actions">
+          <button id="reviewToggle" class="secondary-btn">☆ وضع علامة للمراجعة</button>
+          <button id="revealAnswer" class="text-btn">إظهار الإجابة</button>
+        </div>
+
+        <section id="feedbackPanel" class="feedback-panel" hidden>
+          <div id="answerStatus" class="answer-status"></div>
+          <div class="explain-grid">
+            <div class="explain-block">
+              <h3>الجملة الصحيحة</h3>
+              <p id="completedSentence" class="english" dir="ltr"></p>
+              <p id="translation"></p>
+            </div>
+            <div class="explain-block">
+              <h3>القاعدة</h3>
+              <p id="grammarName"></p>
+              <p id="explanation"></p>
+              <button id="openRelatedLesson" class="secondary-btn">فتح الدرس المرتبط</button>
+            </div>
+            <div class="explain-block">
+              <h3>لماذا هذه الإجابة؟</h3>
+              <p id="correctReason"></p>
+            </div>
+            <div class="explain-block">
+              <h3>العلامة الدالة</h3>
+              <p id="clue"></p>
+            </div>
+          </div>
+          <div class="trap-box"><strong>انتبه في الاختبار</strong><p id="commonTrap"></p></div>
+          <details class="wrong-details" open>
+            <summary>سبب خطأ الخيارات الأخرى</summary>
+            <div id="wrongReasons"></div>
+          </details>
+          <div class="examples-block">
+            <h3>مثالان إضافيان</h3>
+            <div id="examplesList"></div>
+          </div>
+          <div class="objective-box"><strong>ماذا يقيس هذا السؤال؟</strong><p id="objective"></p></div>
+          <div class="mini-quiz">
+            <h3>سؤال تدريبي مصغر</h3>
+            <p id="miniText" class="english" dir="ltr"></p>
+            <div id="miniOptions" class="mini-options"></div>
+            <div id="miniFeedback" class="mini-feedback" aria-live="polite"></div>
+          </div>
+        </section>
+
+        <div class="nav-actions">
+          <button id="prevQuestion" class="secondary-btn">السابق</button>
+          <button id="nextQuestion" class="primary-btn">التالي</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="lessonsView" class="view" aria-labelledby="lessonsTitle">
+    <div class="section-heading">
+      <div><span class="eyebrow">دورة تأسيسية مختصرة</span><h1 id="lessonsTitle">أساسيات اللغة الإنجليزية لاختبار دخول المعهد</h1>
+      <p>عشرون وحدة مرتبة، وكل درس مرتبط بالأسئلة التي تقيس القاعدة نفسها.</p></div>
+      <button class="secondary-btn" data-view="home">العودة للرئيسية</button>
+    </div>
+    <div class="lessons-toolbar">
+      <label class="field">البحث داخل الدروس
+        <input id="lessonSearch" type="search" placeholder="مثال: المضارع البسيط، since، حروف الجر">
+      </label>
+      <button id="expandLessons" class="secondary-btn">فتح جميع الدروس</button>
+    </div>
+    <div id="lessonsList" class="lessons-list"></div>
+  </section>
+
+  <section id="resultsView" class="view" aria-labelledby="resultsTitle">
+    <div class="section-heading no-print">
+      <div><span class="eyebrow">تحليل الأداء</span><h1 id="resultsTitle">نتائجك ونقاط المراجعة</h1></div>
+      <button class="secondary-btn" data-view="home">العودة للرئيسية</button>
+    </div>
+    <div id="noResults" class="empty-state">
+      <h2>لا توجد نتيجة مكتملة بعد</h2>
+      <p>سلّم اختبارًا لعرض التقرير التشخيصي هنا.</p>
+      <button class="primary-btn" data-view="practice">ابدأ اختبارًا تجريبيًا</button>
+    </div>
+    <div id="resultsContent" hidden>
+      <div class="result-hero">
+        <div class="score-ring"><strong id="scorePercent">0%</strong><span>النسبة</span></div>
+        <div>
+          <h2 id="assessmentText"></h2>
+          <p class="disclaimer">هذه النتيجة تدريبية وليست نتيجة رسمية، ولا تعني القبول أو الاجتياز النهائي؛ لأن معيار الاجتياز الرسمي يحدده المعهد.</p>
+        </div>
+      </div>
+      <div class="result-stats">
+        <div><strong id="statTotal"></strong><span>الأسئلة</span></div>
+        <div><strong id="statCorrect"></strong><span>صحيحة</span></div>
+        <div><strong id="statWrong"></strong><span>خاطئة</span></div>
+        <div><strong id="statTime"></strong><span>الوقت</span></div>
+      </div>
+      <div class="result-columns">
+        <article class="info-card"><h2>القواعد المتقنة</h2><div id="masteredTopics" class="topic-chips"></div></article>
+        <article class="info-card"><h2>قواعد تحتاج إلى مراجعة</h2><div id="weakTopics" class="topic-chips"></div></article>
+      </div>
+      <article class="info-card">
+        <h2>الأسئلة التي تحتاج إلى مراجعة</h2>
+        <div id="wrongQuestionsList" class="wrong-question-list"></div>
+      </article>
+      <div class="result-actions no-print">
+        <button id="retryWrong" class="primary-btn">إعادة الأسئلة الخاطئة فقط</button>
+        <button id="reviewAll" class="secondary-btn">مراجعة جميع الإجابات وشرحها</button>
+        <button id="newTest" class="secondary-btn">بدء اختبار جديد</button>
+        <button id="printResult" class="secondary-btn">طباعة النتيجة</button>
+      </div>
+      <article class="info-card history-card no-print">
+        <h2>النتائج السابقة</h2>
+        <div id="historyList"></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="reportView" class="view">
+    <div class="section-heading"><div><span class="eyebrow">تقرير الاستخراج</span><h1>ملخص المصدر والجودة</h1></div><button class="secondary-btn" data-view="home">العودة</button></div>
+    <div id="reportContent" class="report-content"></div>
+  </section>
+</main>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<footer class="site-footer">
+  <p>أداة مراجعة تعليمية تعمل دون اتصال بالإنترنت.</p>
+  <button class="text-btn" data-view="report">عرض تقرير الاستخراج</button>
+</footer>
+
+<script src="js/original-questions.js"></script>
+<script src="js/practice-questions.js"></script>
+<script src="js/lessons.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/quiz-engine.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
